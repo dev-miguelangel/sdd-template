@@ -1,0 +1,69 @@
+{
+  "specsDir": "specs",
+  "srcDir": "src",
+  "testsDir": "tests",
+  "testFilePattern": "\\.test\\.(js|mjs)$",
+  "requiredSpecFiles": [
+    "requirements.md",
+    "design.md",
+    "tasks.md"
+  ],
+  "validStatuses": [
+    "draft",
+    "approved",
+    "implemented",
+    "deprecated"
+  ],
+  "traceabilityStatuses": [
+    "approved",
+    "implemented"
+  ],
+  "coverage": {
+    "lines": 90,
+    "branches": 85,
+    "functions": 90
+  },
+  "forbiddenPatterns": {
+    "tests": [
+      {
+        "pattern": "\\b(test|it|describe)\\.only\\s*\\(",
+        "message": "Test exclusivo (.only) deja tests sin ejecutar"
+      },
+      {
+        "pattern": "\\b(test|it|describe)\\.(skip|todo)\\s*\\(",
+        "message": "Test desactivado (.skip/.todo)"
+      },
+      {
+        "pattern": "\\{\\s*(skip|todo)\\s*:\\s*true",
+        "message": "Test desactivado vía opciones { skip/todo: true }"
+      }
+    ],
+    "src": [
+      {
+        "pattern": "\\bdebugger\\b",
+        "message": "Sentencia debugger"
+      },
+      {
+        "pattern": "console\\.log\\s*\\(",
+        "message": "console.log en código de producción"
+      },
+      {
+        "pattern": "\\b(TODO|FIXME)\\b(?!\\s*\\([A-Z]+-\\d+\\))",
+        "message": "TODO/FIXME sin ticket, usa TODO(ABC-123)"
+      },
+      {
+        "pattern": "Math\\.random\\s*\\(",
+        "message": "Aleatoriedad no inyectada: recibe un generador como parámetro"
+      },
+      {
+        "pattern": "Date\\.now\\s*\\(|new Date\\(\\s*\\)",
+        "message": "Reloj no inyectado: recibe now() como dependencia"
+      },
+      {
+        "pattern": "(api[_-]?key|secret|password|token)\\s*[:=]\\s*['\"][^'\"]{8,}['\"]",
+        "flags": "i",
+        "message": "Posible secreto hardcodeado"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+#!/bin/sh
+# Gate determinista local. Actívalo con: npm run setup:githooks
+echo "pre-commit: npm run verify"
+npm run --silent verify || {
+  echo "✘ Commit bloqueado: verify en rojo."
+  exit 1
+}
