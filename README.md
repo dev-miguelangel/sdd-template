@@ -67,4 +67,4 @@ Los guardrails de spec y trazabilidad son agnósticos del lenguaje. Para Python,
 
 ## Licencia
 
-[MIT](LICENSE) © 2026 Miguelangel
+[MIT](LICENSE) © 2026 Miguel Angel Gonzalez Jaimen
