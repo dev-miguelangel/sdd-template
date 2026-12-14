@@ -1,11 +1,24 @@
 # sdd-template
 
+[![verify](https://github.com/dev-miguelangel/sdd-template/actions/workflows/verify.yml/badge.svg)](https://github.com/dev-miguelangel/sdd-template/actions/workflows/verify.yml)
+![Node.js ≥ 22](https://img.shields.io/badge/node-%E2%89%A5%2022-339933?logo=node.js&logoColor=white)
+![Sin dependencias](https://img.shields.io/badge/dependencias-0-brightgreen)
+
 Plantilla para trabajar con agentes de IA usando **Spec-Driven Development (SDD)** y **verificación determinista** (TDD + Guardrails). Sin dependencias: solo Node.js ≥ 22.
 
 ```
 Petición ─▶ requirements.md ─▶ design.md ─▶ tasks.md ─▶ test RED ─▶ código GREEN ─▶ npm run verify ✔
            (sdd-specify)      (sdd-design)  (sdd-tasks)   └──────── sdd-implement ───────┘   (sdd-verify)
                  ▲ humano aprueba
+```
+
+## Usar esta plantilla
+
+Pulsa **Use this template → Create a new repository** en GitHub, o desde la terminal:
+
+```bash
+gh repo create mi-proyecto --template dev-miguelangel/sdd-template --private --clone
+cd mi-proyecto
 ```
 
 ## Inicio rápido
