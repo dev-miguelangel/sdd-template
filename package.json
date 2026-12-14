@@ -2,6 +2,7 @@
   "name": "sdd-template",
   "version": "0.1.0",
   "description": "Plantilla de Spec-Driven Development con verificación determinista (TDD + Guardrails)",
+  "license": "MIT",
   "type": "module",
   "private": true,
   "engines": {

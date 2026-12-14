@@ -3,6 +3,7 @@
 [![verify](https://github.com/dev-miguelangel/sdd-template/actions/workflows/verify.yml/badge.svg)](https://github.com/dev-miguelangel/sdd-template/actions/workflows/verify.yml)
 ![Node.js ≥ 22](https://img.shields.io/badge/node-%E2%89%A5%2022-339933?logo=node.js&logoColor=white)
 ![Sin dependencias](https://img.shields.io/badge/dependencias-0-brightgreen)
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-blue)](LICENSE)
 
 Plantilla para trabajar con agentes de IA usando **Spec-Driven Development (SDD)** y **verificación determinista** (TDD + Guardrails). Sin dependencias: solo Node.js ≥ 22.
 
@@ -63,3 +64,7 @@ Los guardrails de spec y trazabilidad son agnósticos del lenguaje. Para Python,
 - cambia `srcDir`, `testsDir` y `testFilePattern` en `sdd.config.json`;
 - sustituye `scripts/run-coverage.mjs` por tu runner (`pytest --cov --cov-fail-under=90`, `go test -cover`…);
 - conserva la convención: el archivo de test declara `Spec: specs/NNN-slug` y los tests nombran el `AC-x.y`.
+
+## Licencia
+
+[MIT](LICENSE) © 2026 Miguelangel
